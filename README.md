@@ -15,4 +15,6 @@ make -C vps-stacks/<project_folder>/ down
 make -C vps-stacks/<project_folder>/ restart
 make -C vps-stacks/<project_folder>/ config
 make -C vps-stacks/<project_folder>/ logs
+make -C vps-stacks/<project_folder>/ backup
+make -C vps-stacks/<project_folder>/ restore BACKUP=<backup_folder>
 ```
